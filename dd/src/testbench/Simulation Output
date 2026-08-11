@@ -1,0 +1,57 @@
+DIGITAL DOOR LOCK SIMULATION
+
+--------------------------------------
+TEST 1: RESET
+--------------------------------------
+Door Locked = 1
+Unlock = 0
+Alarm = 0
+
+--------------------------------------
+TEST 2: CORRECT PASSWORD
+--------------------------------------
+Password = 1010
+Unlock = 1
+Locked = 0
+Alarm = 0
+
+--------------------------------------
+TEST 3: FIRST WRONG PASSWORD
+--------------------------------------
+Password = 0000
+Wrong Attempt = 1
+Unlock = 0
+Locked = 1
+
+--------------------------------------
+TEST 4: SECOND WRONG PASSWORD
+--------------------------------------
+Password = 1111
+Wrong Attempt = 1
+Unlock = 0
+Locked = 1
+
+--------------------------------------
+TEST 5: THIRD WRONG PASSWORD
+--------------------------------------
+Password = 0101
+Alarm = 1
+Unlock = 0
+Locked = 1
+
+--------------------------------------
+TEST 6: RESET
+--------------------------------------
+Alarm = 0
+Locked = 1
+
+--------------------------------------
+TEST 7: CORRECT PASSWORD
+--------------------------------------
+Password = 1010
+Unlock = 1
+Locked = 0
+
+--------------------------------------
+DIGITAL DOOR LOCK SIMULATION COMPLETE
+--------------------------------------
